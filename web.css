@@ -4,11 +4,6 @@
           background-image: url("bg.jpg");
           background-repeat: repeat; /* Tiles the image naturally without stretching */
           background-size: auto;     /* Keeps original sharp pixel dimensions */
-
-          -webkit-background-size: cover;
-          -moz-background-size: cover;
-          -o-background-size: cover;
-          background-size: cover;
           color: royalblue;
         }
 
