@@ -11,7 +11,7 @@
           -o-background-size: cover;
           background-size: cover;
           color: #0000009a;
-          color: black;
+          color: royalblue;
         }
 
 .togl{
@@ -184,7 +184,7 @@ footer{
 }
 .nav-pills .nav-link.active, .nav-pills .show>.nav-link {
   color: rgb(0, 0, 0);
-  background-color: #ff6271;
+  background-color: lemongreen;
 }
 
 
