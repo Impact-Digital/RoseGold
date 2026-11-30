@@ -1,7 +1,7 @@
  body {
           
           font-family: 'Roboto Slab';
-          background-color: white;
+          background-color: mintcream;
           -webkit-background-size: cover;
           -moz-background-size: cover;
           -o-background-size: cover;
@@ -100,7 +100,7 @@
   display: flex;
   width: 50px;
   height: 50px;
-  background-color: white;
+  background-color: black;
   border-radius: 100%;
   justify-content: center;
   align-items: center;
