@@ -6,7 +6,7 @@
           -moz-background-size: cover;
           -o-background-size: cover;
           background-size: cover;
-          color: black;
+          color: #0000009a;
           color: black;
         }
 
@@ -168,7 +168,7 @@ footer{
 }
 .all_font{
   text-decoration: none;
-  color: white;
+  color: black;
   font-size: 3.5rem ;
 }
 
